@@ -1,3 +1,10 @@
+### Mentor
+|.     |NAME|EMAIL|
+|------|----|-----|
+|Mentor|S.N.Nandurkar||
+
+
+### Team
 |SL NO.|NAME|EMAIL|SECTION|SRN|PHOTOS|
 |------|----|-----|-------|---|------|
 |1.|SWAPNIL LAXMAN SHAHAPURKAR|swapnil.92003@gmail.com|F|02FE22BCS163|<img src="https://github.com/CEER-FDiv/F6/assets/118825325/58737e30-6c22-42bb-a0b0-bf5a1e44a1ec.jpg" lenght="130" width="130">|
