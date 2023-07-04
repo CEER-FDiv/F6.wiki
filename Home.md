@@ -1,3 +1,7 @@
 ## Welcome to the Engineering exploration project of group no:F6 
- **Wall PAINTING DEVICE**
+
+
+## Project topic : Semi Automatic Wall Painting Machine 
+
+## Project Name : Painting Master
 
